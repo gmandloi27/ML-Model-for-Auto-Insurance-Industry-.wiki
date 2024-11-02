@@ -66,12 +66,6 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 
 * Implement feature selection and tuning for improved model accuracy, focusing on balancing precision and recall.
 
-**Task 5:** 
-
-**Deployment and Monitoring**
-
-* Deploy the final model using Google Colab and Docker for scalability and real-time prediction testing.
-
 **Execution on Learning Platform**
 
 * **Hands-on Practice:** Code along on a local machine for data processing tasks.
