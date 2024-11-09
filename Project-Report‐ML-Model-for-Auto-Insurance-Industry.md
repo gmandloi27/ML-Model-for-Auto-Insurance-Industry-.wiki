@@ -1,12 +1,12 @@
 **Final Project Report for Machine Learning Model for Auto Insurance Industry**
 ________________________________________
-**About the Project**
+# **About the Project**
 
 The "Machine Learning Model for Auto Insurance Industry" project focuses on creating a predictive model that assists insurance companies in managing risk, optimizing premiums, and boosting profitability. With increasing online insurance applications and competitive pricing, this model aims to analyze customer data to identify those less likely to file claims. The project involves preprocessing a dataset of 600,000 records and 57 features, performing exploratory data analysis (EDA), and selecting the most relevant features to train a model capable of predicting insurance claims. By leveraging advanced machine learning techniques and cloud deployment, this project enables real-time analysis and decision-making, supporting effective and competitive pricing strategies for the auto insurance industry.
 ________________________________________
-**System Requirements**
+# **System Requirements**
 
-**•	Software:**
+## **•	Software:**
 
 o	Python 3.8 or above
 
@@ -18,7 +18,7 @@ o	Docker (for deployment)
 
 o	Nimbus Platform (for cloud testing and deployment)
 
-**•	Hardware:**
+## **•	Hardware:**
 
 o	CPU: Quad-core processor or higher
 
@@ -28,7 +28,7 @@ o	Storage: At least 10GB free space
 
 o	Internet Connection: For accessing cloud resources and deploying on Nimbus
 ________________________________________
-**Functional Requirements**
+# **Functional Requirements**
 
 1.	**Data Preprocessing** – Clean data by handling missing values, normalizing features, and managing class imbalance.
 2.	**Feature Engineering** – Select and engineer the most influential features to improve model accuracy.
@@ -36,7 +36,7 @@ ________________________________________
 4.	**Model Evaluation** – Evaluate models using metrics like F1-score, precision, recall, and accuracy.
 5.	**Deployment**– Deploy the final model on the Nimbus cloud platform for real-time prediction.
 ________________________________________
-**User Interface Requirements**
+# **User Interface Requirements**
 
 A basic interface for viewing predictions and generating reports could enhance usability for business analysts, allowing them to input customer data and view claim predictions. This may include:
 
@@ -44,9 +44,9 @@ A basic interface for viewing predictions and generating reports could enhance u
 
 •	Dashboard displaying model predictions, probability scores, and key insights
 ________________________________________
-**Inputs and Outputs**
+# **Inputs and Outputs**
 
-**•	Inputs:**
+## **•	Inputs:**
 
 o	Customer demographic data (age, gender, location)
 
@@ -54,7 +54,7 @@ o	Vehicle information (age, model, driving record)
 
 o	Historical claim data
 
-**•	Outputs:**
+## **•	Outputs:**
 
 o	Prediction (Claim or No Claim)
 
@@ -62,7 +62,7 @@ o	Probability score for likelihood of claim
 
 o	Key features impacting the prediction
 ________________________________________
-**List of Subsystems**
+# **List of Subsystems**
 
 1.	**Data Processing Subsystem:** Handles data cleaning, normalization, and preparation.
 2.	**Feature Engineering Subsystem:** Identifies and transforms relevant features.
@@ -70,7 +70,7 @@ ________________________________________
 4.	**Evaluation Subsystem:** Assesses model performance using various metrics.
 5.	**Deployment Subsystem:** Deploys the final model on Nimbus for real-time usage.
 ________________________________________
-**Other Applications Relevant to the Project**
+# **Other Applications Relevant to the Project**
 The ML model can be applied to other insurance domains, including:
 
 1.	Health Insurance: To predict patient risk and optimize premium costs.
@@ -1076,25 +1076,25 @@ ________________________________________
 2.	Brownlee, J. (2020). Machine Learning for Imbalanced Data. Retrieved from MachineLearningMastery.com
 3.	Russell, S., & Norvig, P. (2016). Artificial Intelligence: A Modern Approach. Pearson Education.
 ________________________________________
-**Reflection on Project Creation**
+# **Reflection on Project Creation**
 
-**•	Technical Challenges:**
+## **•	Technical Challenges:**
 
 o	Data Imbalance: The dataset was heavily skewed, making accurate predictions challenging. Addressed with techniques like oversampling and undersampling.
 o	Model Selection: Identifying the best model was complex due to varying performances across algorithms. Iterative tuning and comparative analysis were essential.
 o	Deployment Issues: Implementing a model on Nimbus required familiarity with cloud deployment, which posed initial challenges.
 
-**•	Application of Existing Knowledge:**
+## **•	Application of Existing Knowledge:**
 
 o	Leveraged knowledge in data preprocessing and machine learning algorithms to handle data cleaning, feature selection, and model evaluation.
 o	Experience with Python and Scikit-learn libraries helped streamline data manipulation and model training.
 
-**•	Personal Benefits:**
+## **•	Personal Benefits:**
 
 o	Enhanced understanding of machine learning application in real-world scenarios.
 o	Gained confidence in end-to-end project execution, from data analysis to model deployment.
 
-**•	Additional Knowledge for Improvement:**
+## **•	Additional Knowledge for Improvement:**
 
 o	Cloud Infrastructure Knowledge: More experience with cloud platforms would streamline deployment.
 o	Advanced Model Optimization Techniques: Familiarity with advanced hyperparameter tuning methods and ensemble techniques would benefit model performance.
