@@ -1,14 +1,14 @@
-**Machine Learning Model for Auto Insurance Industry**
+# **Machine Learning Model for Auto Insurance Industry**
 
 **Bytexl’s guided projects**
 
 **Students’ User Guide**
 
-**INSTRUCTIONS FOR STUDENTS**
+# **INSTRUCTIONS FOR STUDENTS**
 ________________________________________
 **Project-Based Learning Course Overview**
 
-**About the Project**
+# **About the Project**
 
 The "Machine Learning Model for Auto Insurance Industry" project is designed to equip you with essential skills in data science and machine learning to predict the likelihood of auto insurance claims. You will develop a model that can help insurance companies optimize premiums, assess risks, and improve profitability.
 **Prerequisites**
@@ -18,13 +18,13 @@ The "Machine Learning Model for Auto Insurance Industry" project is designed to 
 •	Machine Learning Knowledge: Understanding of machine learning algorithms, feature engineering, and model evaluation.
 •	Data Analysis Skills: Experience with data cleaning, handling missing values, and scaling techniques.
 ________________________________________
-**What Will You Learn?**
+# **What Will You Learn?**
 
 •	Insurance Risk Prediction Modeling: Learn how to design predictive models for risk assessment in the insurance industry.
 •	Data Preprocessing and Feature Engineering: Master data preparation techniques to improve model accuracy and reliability.
 •	Model Deployment: Gain experience deploying machine learning models in cloud environments using tools like Nimbus.
 
-**Skills You Will Practice**
+# **Skills You Will Practice**
 
 •	Predictive Modeling for Risk Assessment
 •	Data Processing with Scikit-learn and Pandas
@@ -32,7 +32,7 @@ ________________________________________
 •	Deployment Using Cloud Environments
 
 ________________________________________
-**How to Execute? Your Learning Platform**
+# **How to Execute? Your Learning Platform**
 
 •	Practice New Skills by Completing Job-Related Tasks: Build and tune models to tackle real-world challenges in the insurance industry.
 •	Access All Necessary Tools through Nimbus: No downloads or installation required; Nimbus provides a cloud-based environment for hands-on learning.
@@ -45,13 +45,13 @@ ________________________________________
 •	Step-by-Step Guidance: Follow detailed instructions from your instructor, and gain insights from each project phase.
 
 ________________________________________
-**Learn Step-by-Step**
+# **Learn Step-by-Step**
 
 In this guided project, your educator will provide a detailed walkthrough to complete the "ML Model for Auto Insurance Industry" in 20 hours. Each task is designed to help you build and refine your model, from data preprocessing to deployment.
 ________________________________________
-**Structure for Educators**
+# **Structure for Educators**
 ________________________________________
-**How to Create Use Cases for Students to Practice?**
+# **How to Create Use Cases for Students to Practice?**
 
 Use cases should reflect real-world scenarios such as:
 
@@ -59,11 +59,11 @@ Use cases should reflect real-world scenarios such as:
 2.	Adjusting premiums based on claim likelihood predictions.
 3.	Real-time model testing in a cloud environment.
 ________________________________________
-**Instructions:**
+# **Instructions:**
 
 Welcome to the "Machine Learning Model for Auto Insurance Industry" Project. This guided project will take approximately 20 hours to complete.
 
-**Course Objectives:**
+## **Course Objectives:**
 
 In this project, we will focus on the following objectives:
 
@@ -74,35 +74,35 @@ In this project, we will focus on the following objectives:
 
 By the end of this project, you will be able to deploy a risk prediction model using Nimbus, gaining essential insights for the auto insurance industry.
 ________________________________________
-**Course Structure**
+## **Course Structure**
 
 **The course is divided into three parts:**
 
-**1. Course Overview**
+## **1. Course Overview**
 
 •	This is the introductory reading material covering key concepts in auto insurance, predictive modeling, and project goals.
 
-**2. Project Structure**
+# **2. Project Structure**
 
 The hands-on project on "ML Model for Auto Insurance Industry" is divided into the following tasks:
 
-•	**Task 1: Data Exploration and Preparation**
+## •	**Task 1: Data Exploration and Preparation**
 
 o	Perform exploratory data analysis (EDA) to identify key variables, address missing values, and balance the data for improved model accuracy.
 
-•	**Task 2: Model Development and Training**
+## •	**Task 2: Model Development and Training**
 
 o	Train different models, including Logistic Regression, Random Forest, and XGBoost, and evaluate performance using accuracy, precision, and F1-score.
 
-•	**Task 3: Model Evaluation and Optimization**
+## •	**Task 3: Model Evaluation and Optimization**
 
 o	Refine model performance through hyperparameter tuning,  and analyze results to select the most suitable model.
 
-•	**Task 4: Model Deployment on Nimbus/Colab**
+## •	**Task 4: Model Deployment on Nimbus/Colab**
 
 o	Deploy the optimized model on Nimbus using Docker, allowing for real-time prediction and testing.
 
-**Meet Your Educator:**
+# **Meet Your Educator:**
 
 Hello, and welcome! I am Gaurav Mandloi, and I will be your instructor for this course. With over 14 years of experience in computer science, I specialize in Python for Data Science, Artificial Intelligence and Machine Learning (AIML), Deep Learning, Data Structures, and the Design and Analysis of Algorithms. My career as a technical educator has included roles at several prestigious technical universities, and I am currently associated with IT SPARK TECHNOLOGY in Indore.
 
@@ -116,10 +116,10 @@ When I’m not teaching or involved in research, I enjoy music and cooking. I’
 
 I’m looking forward to a great learning journey with all of you!
 
-**About the Nimbus Platform and the tools required for this project:**
+# **About the Nimbus Platform and the tools required for this project:**
  Nibus has some limitations to import python libraries used in AI and ML. Better to implement code on Google Colab and deploy on Nimbus or github repository.
 
-**Expected Outcomes:**
+# **Expected Outcomes:**
 
 Upon completing the "ML Model for Auto Insurance Industry" project, you will achieve the following outcomes:
 
@@ -143,7 +143,7 @@ o	Understand the end-to-end deployment process, from initial model design to fin
 o	Work through realistic industry scenarios and refine analytical thinking to tackle complex challenges in the auto insurance field.
 o	Strengthen your confidence in applying machine learning and AI to solve business problems, contributing to both personal skill development and industry readiness.
 
-**MCQ Set:**
+# **MCQ Set:**
 
 **1.	Which of the following metrics is most appropriate for evaluating a model in an imbalanced classification problem, like predicting auto insurance claims?**
 
@@ -180,7 +180,7 @@ B) Recurrent Neural Network (RNN)
 **C) Random Forest**
 D) Generative Adversarial Network (GAN)
 
-**Earn a Certificate:**  After you have completed the **Machine Learning Model for Auto Insurance Industry** hands-on project, you should 
+# **Earn a Certificate:**  After you have completed the **Machine Learning Model for Auto Insurance Industry** hands-on project, you should 
 
 •	upload your code for it to be assessed
 •	complete the Quiz to assess your knowledge. 
