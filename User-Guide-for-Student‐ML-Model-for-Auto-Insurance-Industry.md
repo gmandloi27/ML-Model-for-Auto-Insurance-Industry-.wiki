@@ -180,7 +180,8 @@ B) Recurrent Neural Network (RNN)
 **C) Random Forest**
 D) Generative Adversarial Network (GAN)
 
-# **Earn a Certificate:**  After you have completed the **Machine Learning Model for Auto Insurance Industry** hands-on project, you should 
+# **Earn a Certificate:**  
+After you have completed the **Machine Learning Model for Auto Insurance Industry** hands-on project, you should 
 
 •	upload your code for it to be assessed
 •	complete the Quiz to assess your knowledge. 
