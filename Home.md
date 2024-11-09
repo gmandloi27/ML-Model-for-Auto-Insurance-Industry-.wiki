@@ -1,10 +1,10 @@
-# ## ### **Machine Learning Model for Auto Insurance Industry - Final Project Wiki**
+# **Machine Learning Model for Auto Insurance Industry - Final Project Wiki**
 
-**Project Overview**
+# **Project Overview**
 
 The "Machine Learning Model for Auto Insurance Industry" project aims to develop a predictive model that helps insurance providers optimize premium pricing, manage risk, and enhance profitability by predicting the likelihood of an auto insurance claim. Using data analytics and machine learning, this project identifies key customer characteristics to assess claim risk, supporting more accurate pricing models for customers.
 
-**Step-by-Step Guide**
+# **Step-by-Step Guide**
 **Project Planning and Requirement Gathering**
 
 **Define Project Goals: **
@@ -19,14 +19,14 @@ Literature Review and Research
 
 **Research Related Studies:** Review existing research on machine learning in insurance, including risk management and customer segmentation.
 
-**Focus Areas:**
+# **Focus Areas:**
 
 Challenges in traditional risk assessment methods in insurance.
 Advantages of predictive modeling in competitive pricing strategies.
 Ethical considerations such as data privacy and bias in model predictions.
 Design the Proposed System Model
 
-**System Components:**
+# **System Components:**
 
 **Data Ingestion:** Collect data on customer demographics, vehicle information, and previous claim history.
 **Data Preprocessing:** Clean and transform data, handle missing values, and normalize features.
@@ -34,13 +34,13 @@ Design the Proposed System Model
 **Feature Engineering:**
 Select and engineer features that best represent claim risk, optimizing for model accuracy.
 
-**Technology and Tools Setup**
+# **Technology and Tools Setup**
 
 **Select Software and Libraries:**
 
 Use Python and libraries such as TensorFlow and Scikit-Learn for data processing and model training.
 
-**Configuration:**
+# **Configuration:**
 
 Set up cloud-based platforms like Google Colab or Nimbus for model development and testing.
 
@@ -54,7 +54,7 @@ Collect or access a dataset with 600,000+ records and 57 features, including cus
 
 Label data to classify records based on whether the customer filed a claim or not.
 
-**Model Training and Implementation**
+# **Model Training and Implementation**
 
 **Train Machine Learning Models:**
 
@@ -66,7 +66,7 @@ Evaluate model accuracy using metrics like F1-score, precision, recall, and accu
 Optimize hyperparameters to improve model performance.
 System Integration and Testing
 
-**Testing:**
+# **Testing:**
 
 Test model performance on new data to assess prediction accuracy and generalizability.
 
@@ -76,21 +76,21 @@ Adjust feature selection, hyperparameters, and model architecture as needed to e
 
 **Deployment and Monitoring**
 
-**Deployment:**
+# **Deployment:**
 
 Deploy the final model on the Nimbus or Google Colab platform, ensuring accessibility and scalability for real-time predictions.
 
-**Monitoring:**
+# **Monitoring:**
 
 Continuously monitor model performance, refine algorithms, and gather feedback to maintain accuracy.
 
-**Evaluation and Reporting**
+# **Evaluation and Reporting**
 
 **Analyze Performance:**
 
 Assess system accuracy, including the impact on operational costs and policy underwriting decisions.
 
-**Final Report:**
+# **Final Report:**
 
 Document the findings, including model performance, scalability options, and future improvement recommendations.
 
