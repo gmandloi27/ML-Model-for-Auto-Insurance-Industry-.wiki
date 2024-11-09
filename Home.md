@@ -1,4 +1,4 @@
-**Machine Learning Model for Auto Insurance Industry - Final Project Wiki**
+# ## ### **Machine Learning Model for Auto Insurance Industry - Final Project Wiki**
 
 **Project Overview**
 
