@@ -22,7 +22,8 @@ The ML model should address the following use cases:
 * Scaling and Normalization
 * Feature Engineering and Dimensionality Reduction
 
-# **Machine Learning Modelling:** Train ML models and test with ensemble methods and neural networks, optimizing the model for the best F1-score.
+# **Machine Learning Modelling:** 
+Train ML models and test with ensemble methods and neural networks, optimizing the model for the best F1-score.
 Start with basic model but eventually move towards ensemble 
 ➢ Use Deep Learning with sklearn MLPClassifier and check if neural network model is better than traditional models 
 ➢ Arrival at a model with best f1-score 
@@ -44,9 +45,11 @@ You will use the ML model to get predictions on new data for which you will not 
 
 
 
-**5. Dataset Dimensions:** Dataset contains 600,000 records with 57 features.
+# **5. Dataset Dimensions:** 
+Dataset contains 600,000 records with 57 features.
 
-**6. Target Environment:**The project will be executed on Google Colab, utilizing its cloud-based environment with pre-installed Python packages.
+# **6. Target Environment:**
+The project will be executed on Google Colab, utilizing its cloud-based environment with pre-installed Python packages.
 
 # **7. Deliverables:**
 
