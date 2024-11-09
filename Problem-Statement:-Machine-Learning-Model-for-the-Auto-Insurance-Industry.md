@@ -1,6 +1,7 @@
 # **Project Overview:**
 
-## **1. Problem Statement:** The auto insurance industry is undergoing significant transformation. Since auto insurance products are relatively homogeneous, companies often engage in price wars. Moreover, the distribution channel has shifted from traditional brokers to online platforms, limiting human interaction in the sales process. This shift necessitates offering competitive pricing to attract customers while also optimizing profitability. Insurance premiums are typically calculated based on over 50 parameters, which makes traditional analytics less effective in distinguishing between customers. This project aims to address these challenges by implementing an ML model to improve insurance premium pricing and claim prediction.
+## **1. Problem Statement:** 
+The auto insurance industry is undergoing significant transformation. Since auto insurance products are relatively homogeneous, companies often engage in price wars. Moreover, the distribution channel has shifted from traditional brokers to online platforms, limiting human interaction in the sales process. This shift necessitates offering competitive pricing to attract customers while also optimizing profitability. Insurance premiums are typically calculated based on over 50 parameters, which makes traditional analytics less effective in distinguishing between customers. This project aims to address these challenges by implementing an ML model to improve insurance premium pricing and claim prediction.
 
 ## **2. Goal:** The objective of this project is to develop a Machine Learning (ML) model that can predict if an auto owner will file a claim in the following year.
 
