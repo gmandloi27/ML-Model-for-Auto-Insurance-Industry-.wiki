@@ -1,17 +1,17 @@
-**Project Overview:**
+# **Project Overview:**
 
-**1. Problem Statement:** The auto insurance industry is undergoing significant transformation. Since auto insurance products are relatively homogeneous, companies often engage in price wars. Moreover, the distribution channel has shifted from traditional brokers to online platforms, limiting human interaction in the sales process. This shift necessitates offering competitive pricing to attract customers while also optimizing profitability. Insurance premiums are typically calculated based on over 50 parameters, which makes traditional analytics less effective in distinguishing between customers. This project aims to address these challenges by implementing an ML model to improve insurance premium pricing and claim prediction.
+## **1. Problem Statement:** The auto insurance industry is undergoing significant transformation. Since auto insurance products are relatively homogeneous, companies often engage in price wars. Moreover, the distribution channel has shifted from traditional brokers to online platforms, limiting human interaction in the sales process. This shift necessitates offering competitive pricing to attract customers while also optimizing profitability. Insurance premiums are typically calculated based on over 50 parameters, which makes traditional analytics less effective in distinguishing between customers. This project aims to address these challenges by implementing an ML model to improve insurance premium pricing and claim prediction.
 
-**2. Goal:** The objective of this project is to develop a Machine Learning (ML) model that can predict if an auto owner will file a claim in the following year.
+## **2. Goal:** The objective of this project is to develop a Machine Learning (ML) model that can predict if an auto owner will file a claim in the following year.
 
-**3. Use Cases:** The ML model should address the following use cases:
+## **3. Use Cases:** The ML model should address the following use cases:
 
 * Conquering Market Share: Identify customers least likely to make a claim to offer lower premiums, thereby increasing market share.
 * Risk Management: Accurately predict customers likely to file a claim, allowing appropriate premium pricing.
 * Smooth Processing: Simplify pricing model complexity by utilizing more customer attributes available online, enabling efficient processing.
 * Increased Profits: Reducing claims by 1% could increase profits by 10%. The model aims to support this by accurately identifying high-risk drivers.
 
-**4. Process Flow:**
+## **4. Process Flow:**
 **Exploratory Data Analysis (EDA):** Analyze the dataset to uncover insights, including: 
 * Data Cleanup
 * Missing Value Imputation
@@ -19,7 +19,7 @@
 * Scaling and Normalization
 * Feature Engineering and Dimensionality Reduction
 
-**Machine Learning Modelling:** Train ML models and test with ensemble methods and neural networks, optimizing the model for the best F1-score.
+# **Machine Learning Modelling:** Train ML models and test with ensemble methods and neural networks, optimizing the model for the best F1-score.
 Start with basic model but eventually move towards ensemble 
 ➢ Use Deep Learning with sklearn MLPClassifier and check if neural network model is better than traditional models 
 ➢ Arrival at a model with best f1-score 
@@ -45,7 +45,7 @@ You will use the ML model to get predictions on new data for which you will not 
 
 **6. Target Environment:**The project will be executed on Google Colab, utilizing its cloud-based environment with pre-installed Python packages.
 
-**7. Deliverables:**
+# **7. Deliverables:**
 
 **Exploratory Data Analysis and Modeling Jupyter notebooks (.ipynb files) covering the following:**
 **Detailed Deliverables:**
@@ -62,7 +62,7 @@ You will use the ML model to get predictions on new data for which you will not 
 * Identify features suitable for StandardScaler.
 * Summarize insights and findings from EDA.
 
-**Machine Learning Modelling**
+# **Machine Learning Modelling**
 * Assess Simple Logistic Regression Model's accuracy and its relevance.
 * Determine precision, recall, and F1-score for models.
 * Identify key inferences from model results.
