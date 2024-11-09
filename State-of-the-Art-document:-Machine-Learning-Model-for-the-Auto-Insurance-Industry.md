@@ -1,14 +1,14 @@
-**Project Overview**
+# **Project Overview**
 
-**1. Problem Statement**
+## **1. Problem Statement**
 
 The auto insurance industry faces unique challenges, particularly as the shift to digital platforms limits traditional broker interactions. With homogenous insurance products, companies are often engaged in price competition to attract customers. To ensure profitability, insurers need a model that can predict customer claim behavior, optimize premium pricing, and manage risk effectively. This project focuses on developing a machine learning (ML) model that can accurately predict if a customer will file an auto insurance claim within the next year, enabling insurers to set competitive prices while reducing risk.
 
-**2. Goal**
+## **2. Goal**
 
 Develop a machine learning model capable of predicting whether a customer will make an auto insurance claim in the following year. This model should support decision-making for competitive pricing, risk management, profit maximization, and smooth online processing.
 
-**3. Use Cases**
+## **3. Use Cases**
 
 **The ML model will address key use cases for the auto insurance industry:**
 
@@ -17,11 +17,11 @@ Risk Management: Adjust premiums appropriately based on customers’ likelihood 
 Smooth Processing: Simplify pricing models to manage transactions efficiently, especially with more online customer interactions.
 Increased Profits: Help reduce claims by identifying high-risk drivers, which can significantly boost profits.
 
-**4. Process Flow**
+## **4. Process Flow**
 
-The ML model development process will consist of two primary phases:
+# The ML model development process will consist of two primary phases:
 
-**Phase 1: Exploratory Data Analysis (EDA)**
+## **Phase 1: Exploratory Data Analysis (EDA)**
 **EDA will involve analyzing and preparing the data through various steps:**
 
 **Data Cleanup:** Remove outliers and ensure data consistency.
@@ -32,22 +32,22 @@ The ML model development process will consist of two primary phases:
 
 **Feature Engineering and Dimensionality Reduction:** Select relevant features and reduce dimensionality where necessary.
 
-**Phase 2: Machine Learning Modelling**
+## **Phase 2: Machine Learning Modelling**
 Train and evaluate ML models, initially with simpler models and eventually exploring more complex and ensemble models. The process includes:
 
 **Model Training:** Start with basic models and progress to advanced models like ensemble methods and neural networks.
 Evaluation: Assess models based on accuracy, precision, recall, and F1-score, selecting the best-performing model for production.
 Project Specifications
 
-**5. Dataset Dimensions**
+## **5. Dataset Dimensions**
 
 The dataset comprises 600,000 records and 57 features, including various types of data attributes that will influence the predictive model.
 
-**6. Target Environment**
+## **6. Target Environment**
 
 The project will be developed and executed on Google Colab, which provides a cloud-based, Python-enabled Jupyter Notebook environment, allowing for efficient data processing and model training.
 
-**Deliverables**
+# **Deliverables**
 **The project deliverables will include a series of Jupyter notebooks (.ipynb files) detailing both EDA and modeling stages. Key tasks and insights are as follows:**
 
 **Exploratory Data Analysis (EDA) Deliverables**
@@ -105,5 +105,5 @@ Report feature increase after one-hot encoding and score impact.
 Test MLPClassifier layer configurations to identify the best F1-score.
 Document the optimal layer size.
 
-**Conclusion:**
+# **Conclusion:**
 This project provides a comprehensive solution for the auto insurance industry’s evolving needs, focusing on pricing and claim prediction through ML. The deliverables and methodology ensure that the final model is both robust and practical, capable of supporting informed decision-making, competitive pricing, and effective risk management in an increasingly digital landscape. The structured approach guarantees that the model will be efficient and tailored to the industry’s specific requirements, providing valuable insights and significant performance improvements over traditional methods.
