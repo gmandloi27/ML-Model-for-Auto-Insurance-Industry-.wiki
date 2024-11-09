@@ -1,9 +1,9 @@
-**Bytexl’s Guided Project: Machine Learning Model for Auto Insurance Industry**
+# **Bytexl’s Guided Project: Machine Learning Model for Auto Insurance Industry**
 
-**Project Overview:**
+# **Project Overview:**
 The project, "ML Model for Auto Insurance Industry," focuses on building a machine learning model to support insurance companies in optimizing premiums and risk management by predicting auto insurance claims. This project aims to provide strategic insights for competitive pricing, efficient risk assessment, and enhanced profitability in the auto insurance industry.
 
-**Prerequisites**
+# **Prerequisites**
 
 * **Basic Understanding of Insurance and Risk Management:** Familiarity with basic insurance industry concepts and terminology.**
 
@@ -13,7 +13,7 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 
 * **Data Analysis Skills:** Experience in data cleaning, feature selection, and scaling techniques.
 
-**Learning Outcomes**
+# **Learning Outcomes**
 
 * **Insurance Risk Assessment Modeling:** Learn how to develop predictive models that assess the likelihood of auto insurance claims, using historical data.
 
@@ -32,7 +32,7 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 * **Model Deployment using Google Colab**
 
 
-**Course Structure**
+# **Course Structure**
 
 **Introduction and Course Overview**
 
@@ -40,33 +40,33 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 
 * Background reading on insurance claim prediction, relevant machine learning models, and data science in the insurance sector.
 
-**Project Structure**
+# **Project Structure**
 
-**Task 1:** 
+## **Task 1:** 
 
 **Data Collection and Exploration**
 
 * Perform data analysis on the insurance dataset, identifying essential features such as policy details, demographics, and historical claim data.
 
-**Task 2:** 
+## **Task 2:** 
 
 **Data Preprocessing**
 
 * Clean the dataset by handling missing values, balancing classes, and scaling features to optimize model performance.
 
-**Task 3:** 
+## **Task 3:** 
 
 **Model Training and Evaluation**
 
 * Train various models (e.g., Logistic Regression, Random Forest, XGBoost) and evaluate their performance using metrics like F1-score, accuracy, precision, and recall.
 
-**Task 4:** 
+## **Task 4:** 
 
-**Model Optimization**
+# **Model Optimization**
 
 * Implement feature selection and tuning for improved model accuracy, focusing on balancing precision and recall.
 
-**Execution on Learning Platform**
+# **Execution on Learning Platform**
 
 * **Hands-on Practice:** Code along on a local machine for data processing tasks.
 
@@ -78,7 +78,7 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 
 * **Use Case Creation:** Develop practical scenarios for students to explore, like varying customer demographics, historical claims, and accident likelihood predictions.
 
- * **Guidance for Students:**
+ # * **Guidance for Students:**
 
 * Provide a clear course objective and roadmap.
 
@@ -86,7 +86,7 @@ The project, "ML Model for Auto Insurance Industry," focuses on building a machi
 
 * Facilitate analysis of model outcomes, emphasizing business relevance and report creation.
 
-**Objectives Summary**
+# **Objectives Summary**
 
 By the end of the course, students will be able to:
 
